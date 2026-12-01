@@ -1,2 +1,2 @@
 # UEX
-Unix Environment eXecutive, An operating environment for Linux
+Unix Environment eXecutive, A userspace for Linux
